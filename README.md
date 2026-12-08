@@ -9,6 +9,8 @@ A minimal, editorial personal website for **Manas Moon**. It is designed to feel
 - HTML
 - CSS
 - Vanilla JavaScript
+- Vercel Web Analytics (cookieless page view tracking)
+- Vercel Speed Insights (performance monitoring)
 
 No frameworks, build steps, package managers, or external UI libraries are required.
 
@@ -72,6 +74,15 @@ python -m http.server 8000
 
 Then open `http://localhost:8000/` in your browser.
 
+## Analytics & Performance Monitoring
+
+This website includes:
+
+- **Vercel Web Analytics** — Cookieless tracking of page views, device/browser type, approximate location, and referral source. Must be enabled in your Vercel project dashboard for the script to function.
+- **Vercel Speed Insights** — Monitors and reports on page performance metrics.
+
+Both are configured using vanilla JavaScript (no npm packages required) and load asynchronously to minimize performance impact.
+
 ## Deployment
 
 Upload the entire folder as-is to any static hosting provider:
@@ -79,9 +90,11 @@ Upload the entire folder as-is to any static hosting provider:
 - GitHub Pages
 - Cloudflare Pages
 - Netlify
-- Vercel (Static)
+- Vercel (Static) — **Recommended** to take advantage of the integrated Analytics and Speed Insights
 
 No build command is needed; the publish/output directory is the repository root (`.`).
+
+**For Vercel deployments:** After deploying, enable Web Analytics in your project's Analytics tab in the Vercel dashboard to activate tracking.
 
 ## Future CV
 
